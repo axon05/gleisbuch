@@ -1,0 +1,28 @@
+name: Something is broken
+description: Tell me what went wrong. German or English, both are fine.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out names, exact locations and anything else you would not want others to read.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: "Settings → App"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+  - type: markdown
+    attributes:
+      value: "Is it about an autopilot ride? Please send line, stop and time by email only: https://gleisbuch.de/en/feedback/"

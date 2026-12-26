@@ -1,0 +1,1157 @@
+{
+ "texts": {
+  "de": {
+   "profile_own_posts": "Deine Posts",
+   "stat_likes": "Likes",
+   "block": "Blockieren",
+   "autopilot_checking": "Ich schaue, ob du einsteigst",
+   "autopilot_not_taken": "nicht genommen",
+   "autopilot_departing_check": "fährt ab…",
+   "autopilot_detecting": "Ich finde heraus, worin du sitzt",
+   "ride_stats": "%1$.1f km · %2$d min · %3$d Punkte",
+   "ride_platform": "Gleis %1$s",
+   "stat_hours": "Stunden im Zug",
+   "stat_points": "Punkte · 7 Tage",
+   "ride_stops": "Halte",
+   "ride_private": "Privat",
+   "ride_business": "Dienstlich",
+   "ride_commute": "Arbeitsweg",
+   "stat_rides": "Fahrten",
+   "live_channel": "Laufende Fahrt",
+   "live_channel_text": "Deine Fahrt live: nächster Halt, Verspätung, Ankunft",
+   "live_platform": "Gl. %1$s",
+   "live_arrival": "Ankunft %1$s",
+   "live_late": "+%1$d Min.",
+   "header_autopilot": "Autopilot",
+   "header_minutes": "%1$d Min.",
+   "header_delay": "Min. Verspätung",
+   "header_tap_again": "Nochmal tippen für die große Ansicht",
+   "autopilot_which_train": "In welchem Zug sitzt du?",
+   "autopilot_departed": "Ab %1$s um %2$s",
+   "autopilot_other_train": "Anderer…",
+   "autopilot_got_off_at": "Ausgestiegen: %1$s",
+   "autopilot_exit_walking": "du gehst",
+   "autopilot_exit_steps": "Schritte gespürt",
+   "autopilot_exit_off_route": "neben der Strecke",
+   "autopilot_exit_vehicle_left": "das Fahrzeug müsste weg sein",
+   "autopilot_exit_standing": "Steht am Halt",
+   "autopilot_provisional": "Vorläufig eingecheckt · prüft noch (%d %%)",
+   "autopilot_tunnel": "Kein Empfang · nach Fahrplan geschätzt",
+   "autopilot_still_aboard": "Noch im Zug",
+   "autopilot_changing": "Wir steigen in %1$s um",
+   "autopilot_waiting_next": "Ich achte auf deine nächste Abfahrt",
+   "profile_followers": "Follower",
+   "profile_following": "Gefolgt",
+   "profile_distance": "Gefahren",
+   "profile_distance_compare": "≈ %1$s× Köln → Berlin",
+   "profile_distance_next": "Noch %1$d km bis Köln → Berlin Nr. %2$d",
+   "autopilot_tagline": "Einfach fahren. Gleisbuch erledigt den Rest.",
+   "autopilot_feature_detect": "Erkennt Bus, Bahn und Fähre",
+   "autopilot_feature_detect_text": "Folgt deinem Standort und vergleicht ihn mit jeder Abfahrt in der Nähe.",
+   "autopilot_feature_checkin": "Checkt dich ein",
+   "autopilot_feature_checkin_text": "Auf Träwelling, sobald er sicher ist, und setzt den Halt, an dem du aussteigst.",
+   "autopilot_feature_ask": "Fragt nur, wenn er unsicher ist",
+   "autopilot_feature_ask_text": "Ein Tipp in der Benachrichtigung, keine Menüs.",
+   "autopilot_hold_start": "Gedrückt halten zum Starten",
+   "autopilot_hold_end": "Gedrückt halten zum Beenden",
+   "autopilot_new_journey": "Gedrückt halten für neue Fahrt",
+   "autopilot_hint_real": "Echte Check-ins auf deinem Träwelling-Konto, sichtbar wie dort als Standard eingestellt. Braucht deinen Standort, solange die Fahrt läuft.",
+   "event_none": "Kein Event",
+   "chat_purpose": "Schön, dass du da bist! Was für eine Fahrt wird das?",
+   "chat_friends": "Fährt jemand mit?",
+   "chat_event": "Bist du unterwegs zu einem Event?",
+   "chat_ready": "Alles klar! Halte gedrückt, dann erfasse ich deine Fahrt und checke dich automatisch ein.",
+   "chat_alone": "Nein, nur ich",
+   "chat_other_event": "Anderes Event …",
+   "finale_title": "Angekommen. Das war unsere Reise.",
+   "finale_time": "Reisezeit",
+   "finale_distance": "Luftlinie",
+   "finale_points": "Punkte",
+   "finale_minutes": "%1$d min",
+   "finale_km": "%1$.1f km",
+   "finale_checked_in": "Eingecheckt",
+   "ride_underway": "Unterwegs · noch %1$d min",
+   "muted_text": "Ein Tipp auf den Namen hebt es auf.",
+   "header_kmh": "%1$d km/h",
+   "header_speed": "gerade",
+   "ride_with_one": "%1$s fuhr mit",
+   "live_minutes_left": "min bis zum Ziel",
+   "live_speed": "Tempo",
+   "live_speed_max": "Höchstwert %1$d km/h",
+   "live_next": "Nächster Halt",
+   "live_in_minutes": "in %1$d min, %2$s",
+   "autopilot_until_exit": "min bis zum Ausstieg, %1$s",
+   "autopilot_left_stop": "Zuletzt: %1$s",
+   "checkin_you_are_at": "Du bist an",
+   "checkin_meters": "%1$d m",
+   "checkin_platform": "Gl. %1$s",
+   "checkin_where_off": "Wo steigst du aus?",
+   "checkin_send": "Einchecken",
+   "checkin_done_title": "Eingecheckt",
+   "checkin_reason_0": "Pünktlich eingecheckt: volle Punkte.",
+   "checkin_also_here": "Auch in diesem Zug",
+   "checkin_minutes": "%1$d Min.",
+   "auth_traewelling_button": "Mit Träwelling anmelden",
+   "auth_subtitle": "Dein Reisetagebuch für Bus, Bahn und Fähre.",
+   "auth_password_note": "Du meldest dich auf traewelling.de an. Dein Passwort sieht Gleisbuch nie.",
+   "film_signing_in": "Dein Konto steigt ein …",
+   "first_hello": "Hallo %1$s!",
+   "welcome_visibility": "Wer soll deine Check-ins sehen?",
+   "ride_vis_public": "Alle",
+   "ride_vis_followers": "Follower",
+   "ride_vis_private": "Nur mich",
+   "search_people_hint": "Name oder @Benutzername",
+   "people_all": "Alle",
+   "people_riding": "Unterwegs",
+   "people_likes": "Letzte Likes",
+   "people_now": "Gerade unterwegs",
+   "people_yours": "Deine Leute",
+   "people_new": "Neue Leute für dich",
+   "why_with_you": "Fährt gerade mit dir",
+   "why_riding": "noch %2$d Min. bis %1$s",
+   "why_rode": "%1$d× mit dir gefahren",
+   "why_liked": "Hat %1$s geliked · %2$s",
+   "follow_button": "Folgen",
+   "search_people": "Reisende finden",
+   "checkin_where_on": "Wo steigst du ein?",
+   "say_recognized": "%s erkannt! Ich checke dich ein.",
+   "say_checking_exit": "Bist du ausgestiegen?",
+   "stage_about": "ca.",
+   "say_waiting_next": "Ich achte auf deine nächste Abfahrt.",
+   "log_title": "Logbuch",
+   "say_checking_in": "Ich trage dich gerade ein …",
+   "say_tunnel": "Kein Empfang. Ich schätze nach Fahrplan.",
+   "say_waiting": "Steig ein, ich passe auf.",
+   "say_not_this": "%s ist es nicht.",
+   "log_left": "Das Fahrzeug fuhr ohne dich weiter.",
+   "say_detecting": "Ich finde gerade heraus, worin du sitzt.",
+   "autopilot_estimated": "Nach Fahrplan geschätzt",
+   "say_changing": "Wir steigen in %1$s um.",
+   "log_sure": "Eingecheckt, zu %1$d %% sicher",
+   "log_moves": "An deiner Bewegung erkannt.",
+   "log_rides": "Fahrten",
+   "say_listening": "Ich vergleiche jede Abfahrt um dich herum.",
+   "say_left": "Ausgestiegen in %1$s.",
+   "say_checked_in": "Eingecheckt. An jedem Halt prüfe ich, ob du aussteigst.",
+   "review_note": "Ausgestiegen in %s? Es war knapp.",
+   "say_back": "Da sind wir wieder.",
+   "log_right": "auf Anhieb richtig",
+   "ride_until_next": "min bis %1$s, %2$s"
+  },
+  "en": {
+   "profile_own_posts": "Your posts",
+   "stat_likes": "Likes",
+   "block": "Block",
+   "autopilot_checking": "I’m checking whether you get on",
+   "autopilot_not_taken": "not taken",
+   "autopilot_departing_check": "departing…",
+   "autopilot_detecting": "I’m working out what you’re riding",
+   "ride_stats": "%1$.1f km · %2$d min · %3$d points",
+   "ride_platform": "Platform %1$s",
+   "stat_hours": "hours on trains",
+   "stat_points": "Points · 7 days",
+   "ride_stops": "Stops",
+   "ride_private": "Private",
+   "ride_business": "Business",
+   "ride_commute": "Commute",
+   "stat_rides": "Rides",
+   "live_channel": "Current ride",
+   "live_channel_text": "Your ride live: next stop, delay, arrival",
+   "live_platform": "Pl. %1$s",
+   "live_arrival": "Arrives %1$s",
+   "live_late": "+%1$d min",
+   "header_autopilot": "Autopilot",
+   "header_minutes": "%1$d min",
+   "header_delay": "min late",
+   "header_tap_again": "Tap again for the full view",
+   "autopilot_which_train": "Which train are you on?",
+   "autopilot_departed": "Left %1$s at %2$s",
+   "autopilot_other_train": "Other…",
+   "autopilot_got_off_at": "Got off at %1$s",
+   "autopilot_exit_walking": "you are walking",
+   "autopilot_exit_steps": "steps felt",
+   "autopilot_exit_off_route": "away from the route",
+   "autopilot_exit_vehicle_left": "the vehicle should be gone",
+   "autopilot_exit_standing": "Standing at the stop",
+   "autopilot_provisional": "Checked in for now · still checking (%d %%)",
+   "autopilot_tunnel": "No signal · estimated from the timetable",
+   "autopilot_still_aboard": "Still on board",
+   "autopilot_changing": "We’re changing at %1$s",
+   "autopilot_waiting_next": "I’m watching for your next departure",
+   "profile_followers": "followers",
+   "profile_following": "following",
+   "profile_distance": "Distance travelled",
+   "profile_distance_compare": "≈ %1$s× Cologne → Berlin",
+   "profile_distance_next": "%1$d km to go for Cologne → Berlin no. %2$d",
+   "autopilot_tagline": "Just ride. Gleisbuch takes care of the rest.",
+   "autopilot_feature_detect": "Knows your train, bus or ferry",
+   "autopilot_feature_detect_text": "Follows your location and compares it with every departure nearby.",
+   "autopilot_feature_checkin": "Checks you in",
+   "autopilot_feature_checkin_text": "On Träwelling, as soon as it is sure, and sets the stop where you get off.",
+   "autopilot_feature_ask": "Asks only when unsure",
+   "autopilot_feature_ask_text": "One tap in the notification, no menus.",
+   "autopilot_hold_start": "Hold to start",
+   "autopilot_hold_end": "Hold to end journey",
+   "autopilot_new_journey": "Hold for a new journey",
+   "autopilot_hint_real": "Real check-ins on your Träwelling account, visible as set by default there. Needs your location while the journey runs.",
+   "event_none": "No event",
+   "chat_purpose": "Good to have you on board! What kind of trip is it?",
+   "chat_friends": "Is anyone travelling with you?",
+   "chat_event": "Are you on your way to an event?",
+   "chat_ready": "All set! Hold the button and I’ll record your trip and check you in automatically.",
+   "chat_alone": "No, just me",
+   "chat_other_event": "Another event…",
+   "finale_title": "We’ve arrived. That was our journey.",
+   "finale_time": "travel time",
+   "finale_distance": "as the crow flies",
+   "finale_points": "points",
+   "finale_minutes": "%1$d min",
+   "finale_km": "%1$.1f km",
+   "finale_checked_in": "Checked in",
+   "ride_underway": "On the way · %1$d min left",
+   "muted_text": "Tap a name to unmute.",
+   "header_kmh": "%1$d km/h",
+   "header_speed": "right now",
+   "ride_with_one": "%1$s rode along",
+   "live_minutes_left": "min to go",
+   "live_speed": "Speed",
+   "live_speed_max": "Top speed %1$d km/h",
+   "live_next": "Next stop",
+   "live_in_minutes": "in %1$d min, %2$s",
+   "autopilot_until_exit": "min to your exit, %1$s",
+   "autopilot_left_stop": "Last stop: %1$s",
+   "checkin_you_are_at": "You are at",
+   "checkin_meters": "%1$d m",
+   "checkin_platform": "Pl. %1$s",
+   "checkin_where_off": "Where do you get off?",
+   "checkin_send": "Check in",
+   "checkin_done_title": "Checked in",
+   "checkin_reason_0": "Checked in on time: full points.",
+   "checkin_also_here": "Also on this train",
+   "checkin_minutes": "%1$d min",
+   "auth_traewelling_button": "Sign in with Träwelling",
+   "auth_subtitle": "Your travel diary for trains, buses and ferries.",
+   "auth_password_note": "You sign in at traewelling.de. Gleisbuch never sees your password.",
+   "film_signing_in": "Your account is boarding …",
+   "first_hello": "Hello %1$s!",
+   "welcome_visibility": "Who should see your check-ins?",
+   "ride_vis_public": "Everyone",
+   "ride_vis_followers": "Followers",
+   "ride_vis_private": "Only me",
+   "search_people_hint": "Name or @username",
+   "people_all": "All",
+   "people_riding": "Travelling",
+   "people_likes": "Recent likes",
+   "people_now": "Travelling now",
+   "people_yours": "Your people",
+   "people_new": "New people for you",
+   "why_with_you": "Riding with you right now",
+   "why_riding": "%2$d min to %1$s",
+   "why_rode": "Rode with you %1$d×",
+   "why_liked": "Liked %1$s · %2$s",
+   "follow_button": "Follow",
+   "search_people": "Find travellers",
+   "checkin_where_on": "Where do you get on?",
+   "say_recognized": "%s recognised! I’m checking you in.",
+   "say_checking_exit": "Did you get off?",
+   "stage_about": "approx.",
+   "say_waiting_next": "I’m watching for your next departure.",
+   "log_title": "Logbook",
+   "say_checking_in": "I’m checking you in …",
+   "say_tunnel": "No signal. I’m estimating from the timetable.",
+   "say_waiting": "Get on board, I’m watching.",
+   "say_not_this": "It’s not %s.",
+   "log_left": "The vehicle went on without you.",
+   "say_detecting": "I’m working out what you’re riding.",
+   "autopilot_estimated": "Estimated from the timetable",
+   "say_changing": "We’re changing at %1$s.",
+   "log_sure": "Checked in, %1$d %% sure",
+   "log_moves": "Recognised from your movement.",
+   "log_rides": "Rides",
+   "say_listening": "I’m comparing every departure around you.",
+   "say_left": "You got off at %1$s.",
+   "say_checked_in": "Checked in. At every stop I check whether you get off.",
+   "review_note": "Got off at %s? It was close.",
+   "say_back": "And we’re back.",
+   "log_right": "right first time",
+   "ride_until_next": "min to %1$s, %2$s"
+  }
+ },
+ "libraries": [
+  {
+   "name": "androidx.activity:activity",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.activity:activity-compose",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.activity:activity-ktx",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.annotation:annotation",
+   "version": "1.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.annotation:annotation-experimental",
+   "version": "1.4.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.appcompat:appcompat-resources",
+   "version": "1.7.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.arch.core:core-common",
+   "version": "2.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.arch.core:core-runtime",
+   "version": "2.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.autofill:autofill",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.browser:browser",
+   "version": "1.10.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.collection:collection",
+   "version": "1.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.collection:collection-ktx",
+   "version": "1.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.animation:animation",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.animation:animation-core",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.foundation:foundation",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.foundation:foundation-layout",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.material3:material3",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.material3:material3-ripple",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.material:material-icons-core",
+   "version": "1.7.8",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.material:material-icons-extended",
+   "version": "1.7.8",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.material:material-ripple",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.runtime:runtime",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.runtime:runtime-annotation",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.runtime:runtime-retain",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.runtime:runtime-saveable",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui-geometry",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui-graphics",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui-text",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui-tooling-preview",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui-unit",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose.ui:ui-util",
+   "version": "1.13.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.compose:compose-bom",
+   "version": "2026.12.00",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.concurrent:concurrent-futures",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.concurrent:concurrent-futures-ktx",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.core:core",
+   "version": "1.20.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.core:core-ktx",
+   "version": "1.20.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.core:core-remoteviews",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.core:core-viewtree",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.customview:customview",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.customview:customview-poolingcontainer",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.datastore:datastore",
+   "version": "1.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.datastore:datastore-core",
+   "version": "1.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.datastore:datastore-core-okio",
+   "version": "1.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.datastore:datastore-preferences",
+   "version": "1.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.datastore:datastore-preferences-core",
+   "version": "1.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.datastore:datastore-preferences-external-protobuf",
+   "version": "1.3.0",
+   "license": "BSD 3-Clause \"New\" or \"Revised\" License"
+  },
+  {
+   "name": "androidx.datastore:datastore-preferences-proto",
+   "version": "1.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.emoji2:emoji2",
+   "version": "1.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.exifinterface:exifinterface",
+   "version": "1.4.2",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.fragment:fragment",
+   "version": "1.5.4",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.glance:glance",
+   "version": "1.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.glance:glance-appwidget",
+   "version": "1.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.glance:glance-appwidget-external-protobuf",
+   "version": "1.2.0",
+   "license": "BSD 3-Clause \"New\" or \"Revised\" License"
+  },
+  {
+   "name": "androidx.glance:glance-appwidget-proto",
+   "version": "1.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.glance:glance-material3",
+   "version": "1.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.graphics:graphics-path",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.graphics:graphics-shapes",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.hilt:hilt-common",
+   "version": "1.4.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.hilt:hilt-lifecycle-viewmodel",
+   "version": "1.4.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.hilt:hilt-lifecycle-viewmodel-compose",
+   "version": "1.4.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.hilt:hilt-work",
+   "version": "1.4.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.interpolator:interpolator",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-common",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-common-java8",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-livedata",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-livedata-core",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-livedata-core-ktx",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-process",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-runtime",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-runtime-compose",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-runtime-ktx",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-service",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-viewmodel",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-viewmodel-compose",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-viewmodel-ktx",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-viewmodel-navigation3",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.lifecycle:lifecycle-viewmodel-savedstate",
+   "version": "2.11.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.loader:loader",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.navigation3:navigation3-runtime",
+   "version": "1.2.2",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.navigation3:navigation3-ui",
+   "version": "1.2.2",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.navigationevent:navigationevent",
+   "version": "1.1.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.navigationevent:navigationevent-compose",
+   "version": "1.1.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.profileinstaller:profileinstaller",
+   "version": "1.4.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.room:room-common",
+   "version": "2.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.room:room-runtime",
+   "version": "2.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.savedstate:savedstate",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.savedstate:savedstate-compose",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.savedstate:savedstate-ktx",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.sqlite:sqlite",
+   "version": "2.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.sqlite:sqlite-framework",
+   "version": "2.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.startup:startup-runtime",
+   "version": "1.2.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.tracing:tracing",
+   "version": "2.0.5",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.tracing:tracing-ktx",
+   "version": "2.0.5",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.vectordrawable:vectordrawable",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.vectordrawable:vectordrawable-animated",
+   "version": "1.1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.versionedparcelable:versionedparcelable",
+   "version": "1.1.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.viewpager:viewpager",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.window:window",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.window:window-core",
+   "version": "1.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.work:work-runtime",
+   "version": "2.12.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "androidx.work:work-runtime-ktx",
+   "version": "2.12.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.charleskorn.kaml:kaml",
+   "version": "0.79.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.accompanist:accompanist-drawablepainter",
+   "version": "0.37.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.code.findbugs:jsr305",
+   "version": "3.0.2",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.dagger:dagger",
+   "version": "2.61",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.dagger:dagger-lint-aar",
+   "version": "2.61",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.dagger:hilt-android",
+   "version": "2.61",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.dagger:hilt-core",
+   "version": "2.61",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.google.guava:listenablefuture",
+   "version": "1.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.squareup.okhttp3:okhttp",
+   "version": "5.5.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "com.squareup.okio:okio",
+   "version": "3.18.2",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "dev.chrisbanes.haze:haze",
+   "version": "2.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "dev.chrisbanes.haze:haze-blur",
+   "version": "2.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "dev.chrisbanes.haze:haze-utils",
+   "version": "2.3.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.coil-kt.coil3:coil",
+   "version": "3.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.coil-kt.coil3:coil-compose",
+   "version": "3.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.coil-kt.coil3:coil-compose-core",
+   "version": "3.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.coil-kt.coil3:coil-core",
+   "version": "3.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.coil-kt.coil3:coil-network-core",
+   "version": "3.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.coil-kt.coil3:coil-network-ktor3",
+   "version": "3.7.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-client-content-negotiation",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-client-core",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-client-okhttp",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-events",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-http",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-http-cio",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-io",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-network",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-openapi-schema",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-serialization",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-serialization-kotlinx",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-serialization-kotlinx-json",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-sse",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-utils",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-websocket-serialization",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "io.ktor:ktor-websockets",
+   "version": "3.6.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "it.krzeminski:snakeyaml-engine-kmp",
+   "version": "3.1.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "jakarta.inject:jakarta.inject-api",
+   "version": "2.0.1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "javax.inject:javax.inject",
+   "version": "1",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "net.thauvin.erik.urlencoder:urlencoder-lib",
+   "version": "1.6.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.androidx.lifecycle:lifecycle-common",
+   "version": "2.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.androidx.lifecycle:lifecycle-runtime",
+   "version": "2.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose",
+   "version": "2.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.androidx.savedstate:savedstate",
+   "version": "1.3.6",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.androidx.savedstate:savedstate-compose",
+   "version": "1.3.6",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.animation:animation",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.animation:animation-core",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.foundation:foundation",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.foundation:foundation-layout",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.runtime:runtime",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.runtime:runtime-saveable",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.ui:ui",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.ui:ui-geometry",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.ui:ui-graphics",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.ui:ui-text",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.ui:ui-unit",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.compose.ui:ui-util",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlin:kotlin-stdlib",
+   "version": "2.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlin:kotlin-stdlib-common",
+   "version": "2.5.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:atomicfu",
+   "version": "0.28.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+   "version": "1.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-coroutines-bom",
+   "version": "1.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core",
+   "version": "1.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-coroutines-slf4j",
+   "version": "1.11.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-datetime",
+   "version": "0.6.2",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-io-bytestring",
+   "version": "0.9.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-io-core",
+   "version": "0.9.3",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-serialization-bom",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-serialization-core",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-serialization-json",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains.kotlinx:kotlinx-serialization-json-io",
+   "version": "1.13.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jetbrains:annotations",
+   "version": "23.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.jspecify:jspecify",
+   "version": "1.0.0",
+   "license": "Apache License 2.0"
+  },
+  {
+   "name": "org.slf4j:slf4j-api",
+   "version": "2.0.20",
+   "license": "MIT License"
+  }
+ ]
+}

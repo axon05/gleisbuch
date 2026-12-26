@@ -1,0 +1,11 @@
+name: Idea
+description: Something you would like to see in Gleisbuch. German or English, both are fine.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+      description: What would you like to do, and when would it help you?
+    validations:
+      required: true

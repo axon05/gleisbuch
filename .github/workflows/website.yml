@@ -1,0 +1,36 @@
+name: Website
+
+on:
+  push:
+    branches: [main]
+    paths: ["website/**", ".github/workflows/website.yml"]
+  workflow_dispatch:
+  schedule: # New Year in Germany: publishes the values under "from" in site.json. Repeated in case GitHub skips a run.
+    - cron: "3 23 31 12 *"
+    - cron: "33 23 31 12 *"
+    - cron: "17 2 1 1 *"
+    - cron: "17 8 1 1 *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 website/build.py --release
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: website/public
+      - id: deployment
+        uses: actions/deploy-pages@v5

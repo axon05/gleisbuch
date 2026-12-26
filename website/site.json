@@ -1,0 +1,20 @@
+{
+  "owner": "Felix Beckmann",
+  "street": "Hohe Str. 15",
+  "city": "44139 Dortmund",
+  "mail": "felixbeckmann05@proton.me",
+  "phone": "",
+  "store": "soon",
+  "play": "https://play.google.com/store/apps/details?id=app.gleisbuch",
+  "repo": "https://github.com/axon05/gleisbuch",
+  "base": "",
+  "url": "https://gleisbuch.de",
+  "updated": { "de": "26. Dezember 2026", "en": "26 December 2026" },
+  "from": {
+    "2027-01-01": {
+      "street": "Gehrberg 97",
+      "city": "45138 Essen",
+      "updated": { "de": "1. Januar 2027", "en": "1 January 2027" }
+    }
+  }
+}

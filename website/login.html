@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Gleisbuch · Zurück zur App</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-content:center;gap:20px;justify-items:center;text-align:center;padding:24px;box-sizing:border-box;background:#0a120f;color:#f2f5f3;font:18px/1.5 system-ui,sans-serif}
+h1{font-size:28px;margin:0}
+p{margin:0;max-width:26em;color:#b4beb9}
+a{background:#4be594;color:#06210f;font-weight:600;text-decoration:none;padding:16px 32px;border-radius:99px}
+</style>
+</head>
+<body>
+<h1 id="title">Fast geschafft</h1>
+<p id="text">Tippe auf den Knopf, dann geht es in Gleisbuch weiter.</p>
+<a id="back" href="gleisbuch://traewelling">Zurück zur App</a>
+<script>
+// Fallback for browsers that show this page instead of opening the app. Nothing is stored or sent anywhere.
+const back = document.getElementById("back");
+back.href = "intent://traewelling" + location.search + "#Intent;scheme=gleisbuch;package=app.gleisbuch;end";
+if (!navigator.language.startsWith("de")) {
+  document.documentElement.lang = "en";
+  document.title = "Gleisbuch · Back to the app";
+  document.getElementById("title").textContent = "Almost there";
+  document.getElementById("text").textContent = "Tap the button to continue in Gleisbuch.";
+  back.textContent = "Back to the app";
+}
+history.replaceState(null, "", location.pathname);
+</script>
+</body>
+</html>
